@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Ponchy II - Menú</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .menu-container {
+            background-color: #4b0082; /* Morado similar al cartel */
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .menu-title {
+            color: #ff0000;
+            text-align: center;
+            font-size: 2em;
+            margin-top: 0;
+            text-shadow: 2px 2px #ffffff;
+        }
+        .menu-item {
+            color: #ffff00; /* Amarillo como en el cartel */
+            font-size: 1.3em;
+            padding: 10px;
+            margin: 8px 0;
+            border: 2px solid #ffffff;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+        .menu-item:hover {
+            background-color: #6a0dad;
+        }
+        .dish-display {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <h1 class="menu-title">SNACK "PONCHY II"</h1>
+        
+        <div class="menu-item" onclick="showDish('sale a 8 Bs')">Ají de fideo </div>jnmh 67yyy
+        <div class="menu-item" onclick="showDish('Ají de patas10 Bs')">Ají de patas </div>
+        <div class="menu-item" onclick="showDish('Ranga 15 Bs')">Ranga </div>
+        <div class="menu-item" onclick="showDish('Silpancho 10 Bs')">Silpancho </div>
+        <div class="menu-item" onclick="showDish('Caldo de res 20 Bs.')">Caldo de res </div>
+        <div class="menu-item" onclick="showDish('Caldo de pollo 20 Bs')">Caldo de pollo </div>
+        <div class="menu-item" onclick="showDish('Asado 20 Bs')">Asado </div>
+        <div class="menu-item" onclick="showDish('Lomo 22 Bs')">Lomo </div>
+        <div class="menu-item" onclick="showDish('Chuleta de res 21 Bs')">Chuleta de res</div>
+        <div class="menu-item" onclick="showDish('Milanesa de pollo 20 Bs')">Milanesa de pollo </div>
+        <div class="menu-item" onclick="showDish('Pailita 21 Bs')">Pailita</div>
+        <div class="menu-item" onclick="showDish('Pique macho 25 Bs')">Pique macho</div>
+        
+        <div class="dish-display" id="dishDisplay">Selecciona un plato del menú</div>
+    </div>
+
+    <script>
+        function showDish(dishName) {
+            document.getElementById('dishDisplay').textContent = dishName;
+        }
+    </script>
+</body>
+</html>
